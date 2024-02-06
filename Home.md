@@ -5,3 +5,5 @@ Reference
 [1] M.N.Sawka,L.M.Burke,E.R.Eichner,R.J.Maughan,S.J.Montain,andN.S. Stachenfeld, “Exercise and fluid replacement,” Med. Sci. Sports Exerc., vol. 39, no. 2, pp. 377–390, 2007, doi: 10.1249/mss.0b013e31802ca597.
 [2] M.Millard-Stafford,D.M.Wendland,N.K.O’Dea,andT.L.Norman,“Thirstand hydration status in everyday life,” Nutr. Rev., vol. 70, no. SUPPL/2, pp. S147–S151, 2012, doi: 10.1111/j.1753-4887.2012.00527.x.
 [3] K.TaylorandE.B.Jones,“AdultDehydration,”inStatPearls,TreasureIsland(FL): StatPearls Publishing, 2023. Accessed: Jan. 19, 2024. [Online]. Available: http://www.ncbi.nlm.nih.gov/books/NBK555956/
+
+(Added Feb 6th, Arthur, from the contract)
